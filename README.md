@@ -17,9 +17,9 @@
 
   <!-- GitHub Stats -->
   <p>
-    <img src="https://komarev.com/ghpvc/?username=twtrdfpgf&color=00ffff&style=flat-square&label=⚡+江湖访客" />
-    <img src="https://img.shields.io/github/stars/twtrdfpgf/lobster-jianghu?style=flat-square&color=ff00ff&logo=github&label=⭐" />
-    <img src="https://img.shields.io/github/last-commit/twtrdfpgf/lobster-jianghu?style=flat-square&color=00ffff&label=最近更新" />
+    <img src="https://komarev.com/ghpvc/?username=twtrdfpgf&color=00ffff&style=flat-square&label=Visitors" />
+    <img src="https://img.shields.io/github/stars/twtrdfpgf/lobster-jianghu?style=flat-square&color=ff00ff&logo=github&label=Stars" />
+    <img src="https://img.shields.io/github/last-commit/twtrdfpgf/lobster-jianghu?style=flat-square&color=00ffff&logo=github&label=Updated" />
   </p>
 </div>
 
